@@ -1,5 +1,29 @@
 | 18 Dec 2026 | Arrays | `18dec2026/ElectricityAudit.java` | Average, peak month and above-average count, O(n) time |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | 19 Dec 2026 | Loops | `19dec2026/TemperatureSensor.java` | Skip glitches, halt on first spike, O(n) |
 | 19 Dec 2026 | 2D Arrays | `19dec2026/MarksGrid.java` | Row and column averages of a 3x3 grid, O(r*c) |
 | 19 Dec 2026 | Arrays | `19dec2026/JerseyTally.java` | Frequency tally with a counted array, O(n^2) |
 | 19 Dec 2026 | Math | `19dec2026/MissingSeal.java` | Missing number via sum formula, O(n) |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Date | Topic | File Name | Key Concept / Complexity |
+|---|---|---|---|
+| 21 Dec 2026 | Conditional Statements / Math | `21dec2026/IncomeTaxCalculator.java` | Progressive tax slab calculation with 4% cess and net take-home income, O(1) |
+| 21 Dec 2026 | Conditional Statements / Arithmetic | `21dec2026/FreightTariff.java` | Multi-zone freight calculation with heavy-load, hazard and priority surcharges, O(1) |
+| 21 Dec 2026 | Conditional Statements / Date | `21dec2026/NextDate.java` | Next-day date calculation with leap-year and year rollover handling, O(1) |
+| 21 Dec 2026 | Math | `21dec2026/ClockAngle.java` | Smaller angle calculation between hour and minute hands, O(1) |
+| 21 Dec 2026 | Conditional Statements | `21dec2026/LoanApproval.java` | Loan approval risk classification using credit score, income and debt ratio, O(1) |
+| 21 Dec 2026 | Arithmetic | `21dec2026/BakeryReceipt.java` | Itemized bakery bill calculation with fixed prices and carry-bag fee, O(1) |
+| 21 Dec 2026 | Arithmetic | `21dec2026/FuelCostSplit.java` | Fuel consumption, total trip cost and equal per-friend cost calculation, O(1) |
+| 21 Dec 2026 | Math | `21dec2026/EggCarton.java` | Full carton and leftover egg calculation using division and modulus, O(1) |
+| 21 Dec 2026 | Math / Conditional Statements | `21dec2026/TemperatureConverter.java` | Celsius-to-Fahrenheit conversion with fever alert classification, O(1) |
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Date | Topic | File Name | Key Concept / Complexity |
+|---|---|---|---|
+| 22 Dec 2026 | Math / Loops | `22dec2026/ArmstrongNumber.java` | Three-digit Armstrong number check using digit extraction and cube sum, O(1) |
+| 22 Dec 2026 | Loops / Math | `22dec2026/RangePrime.java` | Prime number identification from 10 to 30 with early divisor exit and counting, O(√n) per number |
+| 22 Dec 2026 | Arrays | `22dec2026/InventoryShelf.java` | Move all zeros to the right while preserving non-zero element order, O(n) |
+| 22 Dec 2026 | 2D Arrays | `22dec2026/DiagonalSum.java` | Calculate primary and secondary diagonal sums of a square matrix, O(n) |
+| 22 Dec 2026 | Arrays | `22dec2026/LeftRotation.java` | Left rotate an array by K positions using a temporary array and modulo, O(n) |
+| 22 Dec 2026 | Patterns / Nested Loops | `22dec2026/StarPyramid.java` | Centered 4-row star pyramid using leading spaces and star count formulas, O(n²) |
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
