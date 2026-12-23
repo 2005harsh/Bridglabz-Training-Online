@@ -30,4 +30,12 @@
 | 22 Dec 2026 | Arrays | `22dec2026/LeftRotation.java` | Left rotate an array by K positions using a temporary array and modulo, O(n) |
 | 22 Dec 2026 | Patterns / Nested Loops | `22dec2026/StarPyramid.java` | Centered 4-row star pyramid using leading spaces and star count formulas, O(n²) |
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
+| Date | Topic | File Name | Key Concept / Complexity |
+|---|---|---|---|
+| 23 Dec 2026 | Conditional Statements & Math | `23dec2026/QuadraticEquation.java` | Calculate discriminant, identify root types and find real roots, O(1) time |
+| 23 Dec 2026 | Conditional Statements & Billing | `23dec2026/HotelTariff.java` | Calculate hotel tariff using season, weekend and breakfast charges, O(1) time |
+| 23 Dec 2026 | Geometry & Logical Conditions | `23dec2026/RectangleOverlap.java` | Check rectangle overlap using minimum and maximum coordinates and calculate overlap area, O(1) time |
+| 23 Dec 2026 | Nested If-Else & Conditions | `23dec2026/SmartThermostat.java` | Select thermostat energy mode based on season and temperature, O(1) time |
+| 23 Dec 2026 | Bitwise Operators | `23dec2026/AccessRightsChecker.java` | Check View, Edit and Delete permissions using bitwise AND flags, O(1) time |
+| 23 Dec 2026 | Conditional Statements & Arithmetic | `23dec2026/UniversityStanding.java` | Calculate percentage, 10-point score and honors standing with eligibility conditions, O(1) time |
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
