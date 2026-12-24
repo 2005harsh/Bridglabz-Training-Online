@@ -37,5 +37,15 @@
 | 23 Dec 2026 | Geometry & Logical Conditions | `23dec2026/RectangleOverlap.java` | Check rectangle overlap using minimum and maximum coordinates and calculate overlap area, O(1) time |
 | 23 Dec 2026 | Nested If-Else & Conditions | `23dec2026/SmartThermostat.java` | Select thermostat energy mode based on season and temperature, O(1) time |
 | 23 Dec 2026 | Bitwise Operators | `23dec2026/AccessRightsChecker.java` | Check View, Edit and Delete permissions using bitwise AND flags, O(1) time |
-| 23 Dec 2026 | Conditional Statements & Arithmetic | `23dec2026/UniversityStanding.java` | Calculate percentage, 10-point score and honors standing with eligibility conditions, O(1) time |
+| 23 Dec 2026 | Conditional Statements & Arithmetic | `23dec2026/UniversityStanding.java` | Calculate percentage, 10-point score and honors standing with 
+eligibility conditions, O(1) time |
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Date | Topic | File Name | Key Concept / Complexity |
+|---|---|---|---|
+| 24 Dec 2026 | 2D Arrays | `24dec2026/SpiralMatrix.java` | Clockwise spiral traversal using boundary shrinking, O(m × n) time |
+| 24 Dec 2026 | 2D Arrays | `24dec2026/RotateMatrix.java` | 90-degree clockwise rotation using transpose and row reversal, O(n²) time |
+| 24 Dec 2026 | 2D Arrays | `24dec2026/SaddlePoint.java` | Find row minimum and column maximum, O(rows × cols) time |
+| 24 Dec 2026 | 2D Arrays | `24dec2026/PascalTriangle.java` | Generate Pascal's triangle using previous-row elements, O(n²) time |
+| 24 Dec 2026 | Arrays | `24dec2026/BestProfitStreak.java` | Kadane's algorithm to find maximum contiguous subarray sum, O(n) time |
+| 24 Dec 2026 | 2D Arrays | `24dec2026/SetMatrixZeroes.java` | Matrix zeroing using row and column markers, O(m × n) time |
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
